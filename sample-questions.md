@@ -1,6 +1,6 @@
 # PMP Sample Questions with Answers
 
-20 worked practice questions for the **Project Management Professional (PMP) (PMP)** exam. Try each one before you open the answer.
+20 worked practice questions for the **Project Management Professional (PMP)** exam. Try each one before you open the answer.
 
 For many more, with the same explanation on every option, use the [PMP practice questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) on SaveMyCert.
 

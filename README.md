@@ -1,6 +1,6 @@
 # PMP Study Guide: Project Management Professional (PMP)
 
-A free, open study guide for the **Project Management Professional (PMP) (PMP)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Project Management Professional (PMP)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
 
 Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide).
 
