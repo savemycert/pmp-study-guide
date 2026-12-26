@@ -1,8 +1,8 @@
 # PMP Study Guide: Project Management Professional (PMP)
 
-A free, open study guide for the **Project Management Professional (PMP)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Project Management Professional (PMP)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -27,7 +27,6 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 | Time limit | 240 min |
 | Passing score | Pass / fail |
 | Format | Multiple choice, multiple response, matching & case scenarios |
-| Exam fee |  |
 | Valid for | 3 years (60 PDUs) |
 
 Exam details change. Always confirm them in the official [PMI PMP Examination Content Outline (July 2026)](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf) from Project Management Institute.
@@ -56,11 +55,11 @@ That is 3 domains and 26 topics. Spend your time in proportion to the weights: t
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: People
 
-**Weight: 33%.** Leading and engaging people: a shared vision, conflict, team leadership, stakeholder engagement and expectations, knowledge transfer and communication. Official weighting 33%.
+**Weight: 33%.** Leading and engaging people: a shared vision, conflict, team leadership, stakeholder engagement and expectations, knowledge transfer and communication.
 
 📝 Revision notes: [Domain 1: People](notes/domain-1-people.md)
 
@@ -107,7 +106,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Process
 
-**Weight: 41%.** Delivering the work: integrated planning and delivery approach, scope, value-based delivery, resources, procurement, finance, quality, schedule, status and closure. Official weighting 41%.
+**Weight: 41%.** Delivering the work: integrated planning and delivery approach, scope, value-based delivery, resources, procurement, finance, quality, schedule, status and closure.
 
 📝 Revision notes: [Domain 2: Process](notes/domain-2-process.md)
 
@@ -164,7 +163,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Business Environment
 
-**Weight: 26%.** Connecting the project to the organization: governance, compliance, change control, impediments and issues, risk, continuous improvement, organizational change and the external environment. Official weighting 26%.
+**Weight: 26%.** Connecting the project to the organization: governance, compliance, change control, impediments and issues, risk, continuous improvement, organizational change and the external environment.
 
 📝 Revision notes: [Domain 3: Business Environment](notes/domain-3-business-environment.md)
 
@@ -211,10 +210,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for PMP
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [PMP revision notes](https://www.savemycert.com/revision/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [PMP revision notes](https://www.savemycert.com/revision/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [PMP practice questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [PMP mock exam](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [PMP mock exam](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [PMP cheat sheet](https://www.savemycert.com/cheat-sheet/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -225,9 +224,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [PMI PMP Examination Content Outline (July 2026)](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf): the official source (Project Management Institute)
 - [PMP certification overview](https://www.savemycert.com/certifications/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide)
-- [PMP revision notes](https://www.savemycert.com/revision/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): every lesson, free to read
+- [PMP revision notes](https://www.savemycert.com/revision/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): every lesson, free with an account
 - [PMP practice questions](https://www.savemycert.com/practice/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): with an explanation on every option
-- [PMP mock exams](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): full-length and timed
+- [PMP mock exams](https://www.savemycert.com/mocks/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [PMP cheat sheet](https://www.savemycert.com/cheat-sheet/pmp-project-management-professional/?utm_source=github&utm_medium=readme&utm_campaign=pmp-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
